@@ -1,0 +1,6 @@
+*.lua
+*.toc
+.busted
+.pkgmeta
+LICENSE
+justfile

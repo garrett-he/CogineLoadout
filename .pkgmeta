@@ -1,0 +1,17 @@
+package-as: CogineLoadout
+enable-toc-creation: yes
+ignore:
+  - spec
+  - docs
+  - .agents
+  - .busted
+  - .editorconfig
+  - .github
+  - .gitignore
+  - .luacheckrc
+  - .prettierignore
+  - .prettierrc
+  - justfile
+  - README.md
+  - README_zhCN.md
+  - AGENTS.md

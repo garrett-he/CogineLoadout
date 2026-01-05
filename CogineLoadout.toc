@@ -1,0 +1,14 @@
+## Interface: 120107, 50504, 20506, 11509, 16001
+## Title: CogineLoadout
+## Notes: Loadout management for the Cogine framework.
+## Author: Garrett HE <garrett.he@outlook.com>
+## X-License: MIT
+## Version: @project-version@
+## Dependencies: Cogine
+## SavedVariablesPerCharacter: CogineLoadoutDB
+
+lib\loadout.lua
+etc\events.lua
+etc\commands.lua
+etc\filters.lua
+main.lua

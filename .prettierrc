@@ -1,0 +1,14 @@
+{
+    "printWidth": 120,
+    "tabWidth": 4,
+    "overrides": [
+        {
+            "files": ["*.md"],
+            "options": { "printWidth": 88 }
+        },
+        {
+            "files": ["*.{yml,yaml}"],
+            "options": { "tabWidth": 2 }
+        }
+    ]
+}

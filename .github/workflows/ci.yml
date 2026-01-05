@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Checkout Cogine
+        uses: actions/checkout@v4
+        with:
+          repository: garrett-he/Cogine
+          path: Cogine
+
+      - name: Set up Lua
+        uses: leafo/gh-actions-lua@v10
+        with:
+          luaVersion: "5.1"
+
+      - name: Set up LuaRocks
+        uses: leafo/gh-actions-luarocks@v4
+
+      - name: Install tools
+        run: |
+          luarocks install luacheck
+          luarocks install busted
+
+      - name: Set up just
+        uses: extractions/setup-just@v2
+
+      - name: Lint
+        run: just lint
+
+      - name: Test
+        run: just test

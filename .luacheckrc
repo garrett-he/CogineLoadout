@@ -26,6 +26,8 @@ read_globals = {
     "tContains",
     "SlashCmdList",
     "Cogine_RaiseEvent",
+    "Cogine_RegisterEvent",
+    "Cogine_UnregisterEvent",
     "Cogine_RegisterCommand",
     "Cogine_UnregisterCommand",
     "Cogine_GetAllRegisteredCommands",

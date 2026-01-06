@@ -14,7 +14,6 @@ globals = {
 
 read_globals = {
     "CreateFrame",
-    "GetAddOnMetadata",
     "UnitClass",
     "UnitName",
     "UnitRace",
@@ -29,10 +28,8 @@ read_globals = {
     "Cogine_RegisterEvent",
     "Cogine_UnregisterEvent",
     "Cogine_RegisterCommand",
-    "Cogine_UnregisterCommand",
     "Cogine_GetAllRegisteredCommands",
     "Cogine_ExecuteString",
-    "Cogine_PrintError",
     "Cogine_PrintWarning",
     "Cogine_PrintInfo",
     "Cogine_GetLastError",
@@ -40,9 +37,6 @@ read_globals = {
     "describe",
     "it",
     "setup",
-    "teardown",
     "before_each",
-    "after_each",
-    "spy",
-    "stub"
+    "after_each"
 }
